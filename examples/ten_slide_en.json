@@ -1,0 +1,26 @@
+{
+  "meta": {"title": "Designing Talks That Land", "author": "Workshop Notes", "language": "en", "format": "16:9", "footer": "Designing Talks That Land"},
+  "theme": "midnight-executive",
+  "motion": {"transition": {"type": "fade", "duration": 0.6}, "by_layout": {"section": {"type": "push", "direction": "l", "duration": 0.6}},
+             "trigger": "onClick"},
+  "slides": [
+    {"layout": "title", "label": "Workshop", "title": "Designing Talks That Land", "subtitle": "From a blank page to a confident delivery", "author": "Workshop Notes", "date": "2026"},
+    {"layout": "section", "number": 1, "title": "Foundations", "subtitle": "Know the audience before the slides"},
+    {"layout": "bullets", "title": "Start with the audience", "icon": "LuUsers", "bullets": ["Who is in the room and what do they already know?", "What decision or action should follow the talk?", "How long do you really have?", "Will it be presented live or read later?"]},
+    {"layout": "timeline", "title": "A presentation project in five stages", "events": [
+      {"date": "Brief", "heading": "Clarify the goal", "text": "Audience, outcome, time"},
+      {"date": "Research", "heading": "Gather evidence", "text": "Sources you can cite"},
+      {"date": "Outline", "heading": "Shape the story", "text": "One message per slide"},
+      {"date": "Design", "heading": "Make it visual", "text": "Layout, type, colour"},
+      {"date": "Rehearse", "heading": "Say it aloud", "text": "Time it, then trim"}]},
+    {"layout": "text_image", "title": "Let visuals carry the idea", "image": "../assets/templates/sample_image.jpg", "alt": "Generated sample image", "caption": "Generated sample image used for layout testing", "bullets": ["Use one strong visual per idea", "Keep text short enough to scan", "Match icons to one family and style"]},
+    {"layout": "stats", "title": "Rules of thumb for pacing", "stats": [
+      {"value": "1.5–2", "label": "minutes per slide in a live talk", "source": "Rule of thumb"},
+      {"value": "1", "label": "message per slide", "source": "Rule of thumb"},
+      {"value": "3", "label": "points a listener can reliably retell", "source": "Rule of thumb"}], "note": "Heuristics, not measurements: adjust to your audience."},
+    {"layout": "chart", "title": "Where the time goes", "chart": {"type": "doughnut", "labels": ["Opening", "Core content", "Questions"], "series": [{"name": "Share of time (%)", "values": [10, 70, 20]}]}, "bullets": ["Spend most time on the core message", "Leave room for questions", "Open with the point, not the agenda"], "source": "Illustrative sample data, not a survey result"},
+    {"layout": "comparison", "title": "Slides as notes or as visuals", "left": {"heading": "Reading deck", "icon": "LuFileText", "points": ["Carries the whole argument", "Denser text is acceptable", "Read alone, later"]}, "right": {"heading": "Live deck", "icon": "LuPresentation", "points": ["Supports the speaker", "Few words, big visuals", "Paced by narration"]}, "verdict": "Decide which one you are building before you start."},
+    {"layout": "conclusion", "title": "Takeaways", "points": ["Know the audience and the outcome", "One message per slide", "Rehearse out loud and trim"], "cta": "Draft your outline today"},
+    {"layout": "references", "references": [{"text": "Office Open XML file formats (ECMA-376)", "url": "https://ecma-international.org/"}, {"text": "Rules of thumb are the author's heuristics, not sourced statistics"}]}
+  ]
+}

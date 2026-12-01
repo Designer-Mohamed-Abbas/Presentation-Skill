@@ -1,0 +1,31 @@
+{
+  "name": "Coral Energy",
+  "colors": {
+    "primary": "F0575D",
+    "secondary": "F9C74F",
+    "accent": "2F3C7E",
+    "dark": "1C2350",
+    "light": "FFFFFF",
+    "soft": "FDEBEC",
+    "text": "1F2340",
+    "muted": "626785",
+    "chart": [
+      "F0575D",
+      "F9C74F",
+      "2F3C7E",
+      "2A9D8F",
+      "8E6C8A",
+      "F3722C"
+    ]
+  },
+  "fonts": {
+    "en": {
+      "head": "Cambria",
+      "body": "Calibri"
+    },
+    "ar": {
+      "head": "Arial",
+      "body": "Arial"
+    }
+  }
+}

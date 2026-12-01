@@ -1,0 +1,23 @@
+{
+  "meta": {"title": "Remote Work: What the Evidence Says", "author": "Strategy Team", "language": "en", "format": "16:9", "footer": "Remote Work Briefing"},
+  "theme": "teal-trust",
+  "motion": {"transition": {"type": "fade", "duration": 0.7}, "first_slide_transition": {"type": "fade", "duration": 1.0},
+             "by_layout": {"section": {"type": "push", "direction": "l", "duration": 0.6}}, "trigger": "afterPrevious"},
+  "slides": [
+    {"layout": "title", "label": "Briefing", "title": "Remote Work: What the Evidence Says", "subtitle": "A short guide for decision-makers", "author": "Strategy Team", "date": "2026"},
+    {"layout": "icon_rows", "title": "Three questions leaders ask", "items": [
+      {"icon": "LuTrendingUp", "heading": "Does it change productivity?", "text": "Results vary by role, team size and how work is coordinated."},
+      {"icon": "LuUsers", "heading": "What happens to collaboration?", "text": "Informal contact drops unless teams plan for it on purpose."},
+      {"icon": "LuWallet", "heading": "What does it cost or save?", "text": "Office space shrinks while tooling and travel budgets shift."}
+    ], "notes": "Frame the three questions before showing any data."},
+    {"layout": "comparison", "title": "Remote versus on-site", "left": {"heading": "Remote-first", "icon": "LuHouse", "points": ["Wider hiring pool", "Flexible hours", "Needs written communication habits"]},
+      "right": {"heading": "On-site", "icon": "LuBuilding2", "points": ["Easy informal contact", "Shared routines", "Limited to commuting distance"]}, "verdict": "Most teams land on a hybrid mix."},
+    {"layout": "process", "title": "Rolling out a hybrid policy", "steps": [
+      {"icon": "LuSearch", "heading": "Listen", "text": "Survey teams and managers."},
+      {"icon": "LuPencilRuler", "heading": "Design", "text": "Set core days and norms."},
+      {"icon": "LuFlaskConical", "heading": "Pilot", "text": "Test with two teams."},
+      {"icon": "LuRefreshCw", "heading": "Review", "text": "Adjust after a quarter."}
+    ]},
+    {"layout": "conclusion", "title": "Key takeaways", "points": ["Decide by role, not by slogan", "Plan for informal contact", "Review the policy every quarter"], "cta": "Start with a two-team pilot"}
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Charcoal Minimal",
+  "colors": {
+    "primary": "36454F",
+    "secondary": "7B8D99",
+    "accent": "E4572E",
+    "dark": "1D262C",
+    "light": "FFFFFF",
+    "soft": "EEF1F3",
+    "text": "1F272C",
+    "muted": "66737C",
+    "chart": [
+      "36454F",
+      "7B8D99",
+      "E4572E",
+      "2A9D8F",
+      "F4B942",
+      "8E6C8A"
+    ]
+  },
+  "fonts": {
+    "en": {
+      "head": "Cambria",
+      "body": "Calibri"
+    },
+    "ar": {
+      "head": "Arial",
+      "body": "Arial"
+    }
+  }
+}

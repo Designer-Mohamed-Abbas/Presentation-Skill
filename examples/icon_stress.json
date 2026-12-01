@@ -1,0 +1,27 @@
+{
+  "meta": {"title": "Icon placement stress test", "language": "en", "format": "16:9", "footer": "Icon stress test"},
+  "theme": "teal-trust",
+  "motion": {"animations": "none", "transition": "none"},
+  "slides": [
+    {"layout": "icon_rows", "title": "Three rows with odd-shaped icons", "items": [
+      {"icon": "LuBanknote", "heading": "A deliberately long heading that wraps onto a second line in narrow cards", "text": "Supporting sentence that is also fairly long so that the stack of heading and text has to be shrunk and centred beside the icon."},
+      {"icon": "LuSmartphone", "heading": "Tall icon", "text": "Short text."},
+      {"icon": "LuBuilding2", "heading": "Another tall icon", "text": "Text with a medium amount of words to check vertical centring."}]},
+    {"layout": "icon_rows", "title": "Six cards in a grid", "items": [
+      {"icon": "LuWorkflow", "heading": "Workflow design", "text": "Map the steps before building."},
+      {"icon": "LuMicroscope", "heading": "Research quality and verification of every claim", "text": "Check primary sources and record dates."},
+      {"icon": "LuLayoutDashboard", "heading": "Dashboards", "text": "Show the numbers that matter."},
+      {"icon": "LuBattery", "heading": "Energy", "text": "Wide icon in a square circle."},
+      {"icon": "LuRuler", "heading": "Measurement", "text": "Long thin icon."},
+      {"icon": "LuGlobe", "heading": "Reach", "text": "Round icon."}]},
+    {"layout": "process", "title": "Five-step process with icons", "steps": [
+      {"icon": "LuSearch", "heading": "Discover", "text": "Interview the people who will use it every day."},
+      {"icon": "LuPencilRuler", "heading": "Define", "text": "Write down the problem in one sentence."},
+      {"icon": "LuLayoutDashboard", "heading": "Prototype", "text": "Sketch and test cheaply."},
+      {"icon": "LuRocket", "heading": "Launch", "text": "Ship to a small group first."},
+      {"icon": "LuRefreshCw", "heading": "Improve", "text": "Review monthly."}]},
+    {"layout": "comparison", "title": "Comparison with long headings", "left": {"icon": "LuHouse", "heading": "Working from a home office most days", "points": ["Quiet focus time", "No commute", "Needs a deliberate routine for contact with the team"]},
+      "right": {"icon": "LuBuilding2", "heading": "Working from a shared office space", "points": ["Easy informal contact", "Clear start and end", "Fixed commute and costs"]}, "verdict": "Pick per role, then review."},
+    {"layout": "bullets", "title": "Bullets with a big icon", "icon": "LuSmartphone", "bullets": ["Tall icon centred in a big circle", "Panel stays inside the slide", "Bullets shrink if they are too long to fit the column comfortably in the space"]}
+  ]
+}

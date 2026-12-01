@@ -1,0 +1,922 @@
+{
+ "_note": "Curated from https://fonts.google.com/ . width_factor values are ESTIMATES used only for overflow prediction (1.0 = Arial-like); has_bold means the family offers a Bold style. Google Fonts are NOT embedded in PPTX: they must be installed on every machine that opens or exports the deck.",
+ "fonts": [
+  {
+   "family": "Cairo",
+   "scripts": [
+    "arabic"
+   ],
+   "category": "sans",
+   "moods": [
+    "modern",
+    "corporate",
+    "friendly"
+   ],
+   "has_bold": true,
+   "width_factor": 1.05,
+   "source": "google",
+   "license": "SIL OFL 1.1 (verify on the font page)",
+   "url": "https://fonts.google.com/specimen/Cairo"
+  },
+  {
+   "family": "Tajawal",
+   "scripts": [
+    "arabic"
+   ],
+   "category": "sans",
+   "moods": [
+    "modern",
+    "corporate",
+    "technical"
+   ],
+   "has_bold": true,
+   "width_factor": 1.0,
+   "source": "google",
+   "license": "SIL OFL 1.1 (verify on the font page)",
+   "url": "https://fonts.google.com/specimen/Tajawal"
+  },
+  {
+   "family": "Almarai",
+   "scripts": [
+    "arabic"
+   ],
+   "category": "sans",
+   "moods": [
+    "friendly",
+    "corporate",
+    "modern"
+   ],
+   "has_bold": true,
+   "width_factor": 1.0,
+   "source": "google",
+   "license": "SIL OFL 1.1 (verify on the font page)",
+   "url": "https://fonts.google.com/specimen/Almarai"
+  },
+  {
+   "family": "IBM Plex Sans Arabic",
+   "scripts": [
+    "arabic"
+   ],
+   "category": "sans",
+   "moods": [
+    "corporate",
+    "technical"
+   ],
+   "has_bold": true,
+   "width_factor": 1.05,
+   "source": "google",
+   "license": "SIL OFL 1.1 (verify on the font page)",
+   "url": "https://fonts.google.com/specimen/IBM+Plex+Sans+Arabic"
+  },
+  {
+   "family": "Noto Sans Arabic",
+   "scripts": [
+    "arabic"
+   ],
+   "category": "sans",
+   "moods": [
+    "corporate",
+    "technical",
+    "neutral"
+   ],
+   "has_bold": true,
+   "width_factor": 1.05,
+   "source": "google",
+   "license": "SIL OFL 1.1 (verify on the font page)",
+   "url": "https://fonts.google.com/specimen/Noto+Sans+Arabic"
+  },
+  {
+   "family": "Noto Kufi Arabic",
+   "scripts": [
+    "arabic"
+   ],
+   "category": "kufi",
+   "moods": [
+    "bold",
+    "modern",
+    "geometric"
+   ],
+   "has_bold": true,
+   "width_factor": 1.1,
+   "source": "google",
+   "license": "SIL OFL 1.1 (verify on the font page)",
+   "url": "https://fonts.google.com/specimen/Noto+Kufi+Arabic"
+  },
+  {
+   "family": "Noto Naskh Arabic",
+   "scripts": [
+    "arabic"
+   ],
+   "category": "naskh",
+   "moods": [
+    "editorial",
+    "traditional",
+    "elegant"
+   ],
+   "has_bold": true,
+   "width_factor": 1.0,
+   "source": "google",
+   "license": "SIL OFL 1.1 (verify on the font page)",
+   "url": "https://fonts.google.com/specimen/Noto+Naskh+Arabic"
+  },
+  {
+   "family": "Amiri",
+   "scripts": [
+    "arabic"
+   ],
+   "category": "naskh",
+   "moods": [
+    "elegant",
+    "traditional",
+    "editorial"
+   ],
+   "has_bold": true,
+   "width_factor": 1.05,
+   "source": "google",
+   "license": "SIL OFL 1.1 (verify on the font page)",
+   "url": "https://fonts.google.com/specimen/Amiri"
+  },
+  {
+   "family": "Readex Pro",
+   "scripts": [
+    "arabic"
+   ],
+   "category": "sans",
+   "moods": [
+    "technical",
+    "modern",
+    "friendly"
+   ],
+   "has_bold": true,
+   "width_factor": 1.1,
+   "source": "google",
+   "license": "SIL OFL 1.1 (verify on the font page)",
+   "url": "https://fonts.google.com/specimen/Readex+Pro"
+  },
+  {
+   "family": "El Messiri",
+   "scripts": [
+    "arabic"
+   ],
+   "category": "display-sans",
+   "moods": [
+    "bold",
+    "elegant",
+    "playful"
+   ],
+   "has_bold": true,
+   "width_factor": 1.0,
+   "source": "google",
+   "license": "SIL OFL 1.1 (verify on the font page)",
+   "url": "https://fonts.google.com/specimen/El+Messiri"
+  },
+  {
+   "family": "Changa",
+   "scripts": [
+    "arabic"
+   ],
+   "category": "sans",
+   "moods": [
+    "bold",
+    "playful",
+    "modern"
+   ],
+   "has_bold": true,
+   "width_factor": 1.0,
+   "source": "google",
+   "license": "SIL OFL 1.1 (verify on the font page)",
+   "url": "https://fonts.google.com/specimen/Changa"
+  },
+  {
+   "family": "Reem Kufi",
+   "scripts": [
+    "arabic"
+   ],
+   "category": "kufi",
+   "moods": [
+    "geometric",
+    "elegant",
+    "modern"
+   ],
+   "has_bold": true,
+   "width_factor": 1.0,
+   "source": "google",
+   "license": "SIL OFL 1.1 (verify on the font page)",
+   "url": "https://fonts.google.com/specimen/Reem+Kufi"
+  },
+  {
+   "family": "Rubik",
+   "scripts": [
+    "arabic"
+   ],
+   "category": "sans",
+   "moods": [
+    "friendly",
+    "modern",
+    "playful"
+   ],
+   "has_bold": true,
+   "width_factor": 1.02,
+   "source": "google",
+   "license": "SIL OFL 1.1 (verify on the font page)",
+   "url": "https://fonts.google.com/specimen/Rubik"
+  },
+  {
+   "family": "Lalezar",
+   "scripts": [
+    "arabic"
+   ],
+   "category": "display",
+   "moods": [
+    "bold",
+    "playful"
+   ],
+   "has_bold": false,
+   "width_factor": 0.95,
+   "source": "google",
+   "license": "SIL OFL 1.1 (verify on the font page)",
+   "url": "https://fonts.google.com/specimen/Lalezar"
+  },
+  {
+   "family": "Lemonada",
+   "scripts": [
+    "arabic"
+   ],
+   "category": "display-sans",
+   "moods": [
+    "playful",
+    "friendly"
+   ],
+   "has_bold": true,
+   "width_factor": 1.1,
+   "source": "google",
+   "license": "SIL OFL 1.1 (verify on the font page)",
+   "url": "https://fonts.google.com/specimen/Lemonada"
+  },
+  {
+   "family": "Vazirmatn",
+   "scripts": [
+    "arabic"
+   ],
+   "category": "sans",
+   "moods": [
+    "corporate",
+    "modern",
+    "technical"
+   ],
+   "has_bold": true,
+   "width_factor": 1.05,
+   "source": "google",
+   "license": "SIL OFL 1.1 (verify on the font page)",
+   "url": "https://fonts.google.com/specimen/Vazirmatn"
+  },
+  {
+   "family": "Harmattan",
+   "scripts": [
+    "arabic"
+   ],
+   "category": "naskh",
+   "moods": [
+    "editorial",
+    "traditional"
+   ],
+   "has_bold": true,
+   "width_factor": 1.0,
+   "source": "google",
+   "license": "SIL OFL 1.1 (verify on the font page)",
+   "url": "https://fonts.google.com/specimen/Harmattan"
+  },
+  {
+   "family": "Poppins",
+   "scripts": [
+    "latin"
+   ],
+   "category": "sans",
+   "moods": [
+    "modern",
+    "friendly",
+    "bold"
+   ],
+   "has_bold": true,
+   "width_factor": 1.1,
+   "source": "google",
+   "license": "SIL OFL 1.1 or Apache-2.0 (verify on the font page)",
+   "url": "https://fonts.google.com/specimen/Poppins"
+  },
+  {
+   "family": "Montserrat",
+   "scripts": [
+    "latin"
+   ],
+   "category": "sans",
+   "moods": [
+    "modern",
+    "bold",
+    "corporate"
+   ],
+   "has_bold": true,
+   "width_factor": 1.12,
+   "source": "google",
+   "license": "SIL OFL 1.1 or Apache-2.0 (verify on the font page)",
+   "url": "https://fonts.google.com/specimen/Montserrat"
+  },
+  {
+   "family": "Inter",
+   "scripts": [
+    "latin"
+   ],
+   "category": "sans",
+   "moods": [
+    "technical",
+    "corporate",
+    "neutral"
+   ],
+   "has_bold": true,
+   "width_factor": 1.03,
+   "source": "google",
+   "license": "SIL OFL 1.1 or Apache-2.0 (verify on the font page)",
+   "url": "https://fonts.google.com/specimen/Inter"
+  },
+  {
+   "family": "Roboto",
+   "scripts": [
+    "latin"
+   ],
+   "category": "sans",
+   "moods": [
+    "neutral",
+    "technical",
+    "corporate"
+   ],
+   "has_bold": true,
+   "width_factor": 0.98,
+   "source": "google",
+   "license": "SIL OFL 1.1 or Apache-2.0 (verify on the font page)",
+   "url": "https://fonts.google.com/specimen/Roboto"
+  },
+  {
+   "family": "Open Sans",
+   "scripts": [
+    "latin"
+   ],
+   "category": "sans",
+   "moods": [
+    "neutral",
+    "corporate",
+    "friendly"
+   ],
+   "has_bold": true,
+   "width_factor": 1.03,
+   "source": "google",
+   "license": "SIL OFL 1.1 or Apache-2.0 (verify on the font page)",
+   "url": "https://fonts.google.com/specimen/Open+Sans"
+  },
+  {
+   "family": "Lato",
+   "scripts": [
+    "latin"
+   ],
+   "category": "sans",
+   "moods": [
+    "friendly",
+    "corporate",
+    "neutral"
+   ],
+   "has_bold": true,
+   "width_factor": 0.98,
+   "source": "google",
+   "license": "SIL OFL 1.1 or Apache-2.0 (verify on the font page)",
+   "url": "https://fonts.google.com/specimen/Lato"
+  },
+  {
+   "family": "DM Sans",
+   "scripts": [
+    "latin"
+   ],
+   "category": "sans",
+   "moods": [
+    "modern",
+    "friendly",
+    "technical"
+   ],
+   "has_bold": true,
+   "width_factor": 1.02,
+   "source": "google",
+   "license": "SIL OFL 1.1 or Apache-2.0 (verify on the font page)",
+   "url": "https://fonts.google.com/specimen/DM+Sans"
+  },
+  {
+   "family": "Raleway",
+   "scripts": [
+    "latin"
+   ],
+   "category": "sans",
+   "moods": [
+    "elegant",
+    "modern"
+   ],
+   "has_bold": true,
+   "width_factor": 1.04,
+   "source": "google",
+   "license": "SIL OFL 1.1 or Apache-2.0 (verify on the font page)",
+   "url": "https://fonts.google.com/specimen/Raleway"
+  },
+  {
+   "family": "Work Sans",
+   "scripts": [
+    "latin"
+   ],
+   "category": "sans",
+   "moods": [
+    "modern",
+    "technical",
+    "neutral"
+   ],
+   "has_bold": true,
+   "width_factor": 1.04,
+   "source": "google",
+   "license": "SIL OFL 1.1 or Apache-2.0 (verify on the font page)",
+   "url": "https://fonts.google.com/specimen/Work+Sans"
+  },
+  {
+   "family": "Source Sans 3",
+   "scripts": [
+    "latin"
+   ],
+   "category": "sans",
+   "moods": [
+    "corporate",
+    "technical",
+    "neutral"
+   ],
+   "has_bold": true,
+   "width_factor": 0.95,
+   "source": "google",
+   "license": "SIL OFL 1.1 or Apache-2.0 (verify on the font page)",
+   "url": "https://fonts.google.com/specimen/Source+Sans+3"
+  },
+  {
+   "family": "IBM Plex Sans",
+   "scripts": [
+    "latin"
+   ],
+   "category": "sans",
+   "moods": [
+    "corporate",
+    "technical"
+   ],
+   "has_bold": true,
+   "width_factor": 1.03,
+   "source": "google",
+   "license": "SIL OFL 1.1 or Apache-2.0 (verify on the font page)",
+   "url": "https://fonts.google.com/specimen/IBM+Plex+Sans"
+  },
+  {
+   "family": "Playfair Display",
+   "scripts": [
+    "latin"
+   ],
+   "category": "serif",
+   "moods": [
+    "elegant",
+    "editorial"
+   ],
+   "has_bold": true,
+   "width_factor": 1.02,
+   "source": "google",
+   "license": "SIL OFL 1.1 or Apache-2.0 (verify on the font page)",
+   "url": "https://fonts.google.com/specimen/Playfair+Display"
+  },
+  {
+   "family": "Lora",
+   "scripts": [
+    "latin"
+   ],
+   "category": "serif",
+   "moods": [
+    "editorial",
+    "elegant",
+    "traditional"
+   ],
+   "has_bold": true,
+   "width_factor": 1.0,
+   "source": "google",
+   "license": "SIL OFL 1.1 or Apache-2.0 (verify on the font page)",
+   "url": "https://fonts.google.com/specimen/Lora"
+  },
+  {
+   "family": "Merriweather",
+   "scripts": [
+    "latin"
+   ],
+   "category": "serif",
+   "moods": [
+    "editorial",
+    "traditional"
+   ],
+   "has_bold": true,
+   "width_factor": 1.1,
+   "source": "google",
+   "license": "SIL OFL 1.1 or Apache-2.0 (verify on the font page)",
+   "url": "https://fonts.google.com/specimen/Merriweather"
+  },
+  {
+   "family": "Oswald",
+   "scripts": [
+    "latin"
+   ],
+   "category": "condensed",
+   "moods": [
+    "bold",
+    "editorial"
+   ],
+   "has_bold": true,
+   "width_factor": 0.82,
+   "source": "google",
+   "license": "SIL OFL 1.1 or Apache-2.0 (verify on the font page)",
+   "url": "https://fonts.google.com/specimen/Oswald"
+  },
+  {
+   "family": "Bebas Neue",
+   "scripts": [
+    "latin"
+   ],
+   "category": "display",
+   "moods": [
+    "bold",
+    "playful"
+   ],
+   "has_bold": false,
+   "width_factor": 0.75,
+   "source": "google",
+   "license": "SIL OFL 1.1 or Apache-2.0 (verify on the font page)",
+   "url": "https://fonts.google.com/specimen/Bebas+Neue"
+  },
+  {
+   "family": "Space Grotesk",
+   "scripts": [
+    "latin"
+   ],
+   "category": "sans",
+   "moods": [
+    "technical",
+    "modern",
+    "bold"
+   ],
+   "has_bold": true,
+   "width_factor": 1.04,
+   "source": "google",
+   "license": "SIL OFL 1.1 or Apache-2.0 (verify on the font page)",
+   "url": "https://fonts.google.com/specimen/Space+Grotesk"
+  },
+  {
+   "family": "Nunito",
+   "scripts": [
+    "latin"
+   ],
+   "category": "rounded",
+   "moods": [
+    "friendly",
+    "playful"
+   ],
+   "has_bold": true,
+   "width_factor": 1.0,
+   "source": "google",
+   "license": "SIL OFL 1.1 or Apache-2.0 (verify on the font page)",
+   "url": "https://fonts.google.com/specimen/Nunito"
+  },
+  {
+   "family": "Plus Jakarta Sans",
+   "scripts": [
+    "latin"
+   ],
+   "category": "sans",
+   "moods": [
+    "modern",
+    "corporate",
+    "friendly"
+   ],
+   "has_bold": true,
+   "width_factor": 1.05,
+   "source": "google",
+   "license": "SIL OFL 1.1 or Apache-2.0 (verify on the font page)",
+   "url": "https://fonts.google.com/specimen/Plus+Jakarta+Sans"
+  },
+  {
+   "family": "Manrope",
+   "scripts": [
+    "latin"
+   ],
+   "category": "sans",
+   "moods": [
+    "modern",
+    "technical",
+    "corporate"
+   ],
+   "has_bold": true,
+   "width_factor": 1.05,
+   "source": "google",
+   "license": "SIL OFL 1.1 or Apache-2.0 (verify on the font page)",
+   "url": "https://fonts.google.com/specimen/Manrope"
+  },
+  {
+   "family": "Arial",
+   "scripts": [
+    "latin",
+    "arabic"
+   ],
+   "category": "sans",
+   "moods": [
+    "neutral"
+   ],
+   "has_bold": true,
+   "width_factor": 1.0,
+   "source": "system",
+   "license": "ships with Office/Windows/macOS",
+   "url": null
+  },
+  {
+   "family": "Calibri",
+   "scripts": [
+    "latin"
+   ],
+   "category": "sans",
+   "moods": [
+    "neutral"
+   ],
+   "has_bold": true,
+   "width_factor": 0.95,
+   "source": "system",
+   "license": "ships with Office/Windows/macOS",
+   "url": null
+  },
+  {
+   "family": "Cambria",
+   "scripts": [
+    "latin"
+   ],
+   "category": "serif",
+   "moods": [
+    "neutral"
+   ],
+   "has_bold": true,
+   "width_factor": 1.0,
+   "source": "system",
+   "license": "ships with Office/Windows/macOS",
+   "url": null
+  },
+  {
+   "family": "Times New Roman",
+   "scripts": [
+    "latin",
+    "arabic"
+   ],
+   "category": "serif",
+   "moods": [
+    "neutral"
+   ],
+   "has_bold": true,
+   "width_factor": 0.95,
+   "source": "system",
+   "license": "ships with Office/Windows/macOS",
+   "url": null
+  },
+  {
+   "family": "Tahoma",
+   "scripts": [
+    "latin",
+    "arabic"
+   ],
+   "category": "sans",
+   "moods": [
+    "neutral"
+   ],
+   "has_bold": true,
+   "width_factor": 1.0,
+   "source": "system",
+   "license": "ships with Office/Windows/macOS",
+   "url": null
+  },
+  {
+   "family": "Georgia",
+   "scripts": [
+    "latin"
+   ],
+   "category": "serif",
+   "moods": [
+    "neutral"
+   ],
+   "has_bold": true,
+   "width_factor": 1.05,
+   "source": "system",
+   "license": "ships with Office/Windows/macOS",
+   "url": null
+  },
+  {
+   "family": "Verdana",
+   "scripts": [
+    "latin",
+    "arabic"
+   ],
+   "category": "sans",
+   "moods": [
+    "neutral"
+   ],
+   "has_bold": true,
+   "width_factor": 1.15,
+   "source": "system",
+   "license": "ships with Office/Windows/macOS",
+   "url": null
+  },
+  {
+   "family": "Trebuchet MS",
+   "scripts": [
+    "latin"
+   ],
+   "category": "sans",
+   "moods": [
+    "neutral"
+   ],
+   "has_bold": true,
+   "width_factor": 1.02,
+   "source": "system",
+   "license": "ships with Office/Windows/macOS",
+   "url": null
+  },
+  {
+   "family": "Courier New",
+   "scripts": [
+    "latin"
+   ],
+   "category": "mono",
+   "moods": [
+    "neutral"
+   ],
+   "has_bold": true,
+   "width_factor": 1.2,
+   "source": "system",
+   "license": "ships with Office/Windows/macOS",
+   "url": null
+  },
+  {
+   "family": "Segoe UI",
+   "scripts": [
+    "latin",
+    "arabic"
+   ],
+   "category": "sans",
+   "moods": [
+    "neutral"
+   ],
+   "has_bold": true,
+   "width_factor": 1.0,
+   "source": "system",
+   "license": "ships with Office/Windows/macOS",
+   "url": null
+  }
+ ],
+ "pairs": [
+  {
+   "id": "corporate",
+   "moods": [
+    "corporate"
+   ],
+   "ar": {
+    "head": "IBM Plex Sans Arabic",
+    "body": "IBM Plex Sans Arabic"
+   },
+   "en": {
+    "head": "IBM Plex Sans",
+    "body": "IBM Plex Sans"
+   }
+  },
+  {
+   "id": "modern",
+   "moods": [
+    "modern"
+   ],
+   "ar": {
+    "head": "Cairo",
+    "body": "Tajawal"
+   },
+   "en": {
+    "head": "Montserrat",
+    "body": "Open Sans"
+   }
+  },
+  {
+   "id": "friendly",
+   "moods": [
+    "friendly"
+   ],
+   "ar": {
+    "head": "Almarai",
+    "body": "Almarai"
+   },
+   "en": {
+    "head": "Nunito",
+    "body": "Nunito"
+   }
+  },
+  {
+   "id": "elegant",
+   "moods": [
+    "elegant"
+   ],
+   "ar": {
+    "head": "Amiri",
+    "body": "Noto Naskh Arabic"
+   },
+   "en": {
+    "head": "Playfair Display",
+    "body": "Lora"
+   }
+  },
+  {
+   "id": "bold",
+   "moods": [
+    "bold"
+   ],
+   "ar": {
+    "head": "Lalezar",
+    "body": "Tajawal"
+   },
+   "en": {
+    "head": "Oswald",
+    "body": "Source Sans 3"
+   }
+  },
+  {
+   "id": "technical",
+   "moods": [
+    "technical"
+   ],
+   "ar": {
+    "head": "Readex Pro",
+    "body": "Noto Sans Arabic"
+   },
+   "en": {
+    "head": "Space Grotesk",
+    "body": "Inter"
+   }
+  },
+  {
+   "id": "editorial",
+   "moods": [
+    "editorial",
+    "traditional"
+   ],
+   "ar": {
+    "head": "Noto Naskh Arabic",
+    "body": "Noto Naskh Arabic"
+   },
+   "en": {
+    "head": "Merriweather",
+    "body": "Lato"
+   }
+  },
+  {
+   "id": "playful",
+   "moods": [
+    "playful"
+   ],
+   "ar": {
+    "head": "Lemonada",
+    "body": "Almarai"
+   },
+   "en": {
+    "head": "Poppins",
+    "body": "DM Sans"
+   }
+  },
+  {
+   "id": "geometric",
+   "moods": [
+    "geometric"
+   ],
+   "ar": {
+    "head": "Reem Kufi",
+    "body": "Tajawal"
+   },
+   "en": {
+    "head": "Montserrat",
+    "body": "Work Sans"
+   }
+  },
+  {
+   "id": "safe",
+   "moods": [
+    "neutral",
+    "safe"
+   ],
+   "ar": {
+    "head": "Arial",
+    "body": "Arial"
+   },
+   "en": {
+    "head": "Cambria",
+    "body": "Calibri"
+   }
+  }
+ ]
+}

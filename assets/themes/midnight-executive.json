@@ -1,0 +1,31 @@
+{
+  "name": "Midnight Executive",
+  "colors": {
+    "primary": "1E2761",
+    "secondary": "5B7BD5",
+    "accent": "F4B942",
+    "dark": "121A44",
+    "light": "FFFFFF",
+    "soft": "E9EDFA",
+    "text": "1B2040",
+    "muted": "5C6488",
+    "chart": [
+      "1E2761",
+      "5B7BD5",
+      "F4B942",
+      "E4572E",
+      "2A9D8F",
+      "8E6C8A"
+    ]
+  },
+  "fonts": {
+    "en": {
+      "head": "Cambria",
+      "body": "Calibri"
+    },
+    "ar": {
+      "head": "Arial",
+      "body": "Arial"
+    }
+  }
+}

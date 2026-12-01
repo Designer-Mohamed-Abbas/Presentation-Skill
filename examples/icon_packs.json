@@ -1,0 +1,14 @@
+{
+  "meta": {"title": "Icons from many libraries", "language": "en", "format": "16:9"},
+  "theme": "midnight-executive",
+  "motion": {"animations": "none", "transition": "none"},
+  "slides": [
+    {"layout": "icon_rows", "title": "One icon from each library", "items": [
+      {"icon": "LuChartBar", "heading": "Lucide", "text": "ISC licence."},
+      {"icon": "PiChartBarFill", "heading": "Phosphor", "text": "MIT licence."},
+      {"icon": "FaChartBar", "heading": "Font Awesome free", "text": "Attribution required."},
+      {"icon": "MdBarChart", "heading": "Material", "text": "Apache-2.0."},
+      {"icon": "TbChartBar", "heading": "Tabler", "text": "MIT."},
+      {"icon": "BsBarChartFill", "heading": "Bootstrap Icons", "text": "MIT."}]}
+  ]
+}

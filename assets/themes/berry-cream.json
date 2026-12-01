@@ -1,0 +1,31 @@
+{
+  "name": "Berry & Cream",
+  "colors": {
+    "primary": "6D2E46",
+    "secondary": "C98B9D",
+    "accent": "E8B04B",
+    "dark": "2E1420",
+    "light": "FFFFFF",
+    "soft": "F7ECEF",
+    "text": "2B1822",
+    "muted": "7B6270",
+    "chart": [
+      "6D2E46",
+      "C98B9D",
+      "E8B04B",
+      "3E7C8A",
+      "8C5E3C",
+      "7A8B99"
+    ]
+  },
+  "fonts": {
+    "en": {
+      "head": "Cambria",
+      "body": "Calibri"
+    },
+    "ar": {
+      "head": "Arial",
+      "body": "Arial"
+    }
+  }
+}

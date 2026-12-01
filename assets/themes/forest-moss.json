@@ -1,0 +1,31 @@
+{
+  "name": "Forest & Moss",
+  "colors": {
+    "primary": "2C5F2D",
+    "secondary": "97BC62",
+    "accent": "E9A23B",
+    "dark": "14301A",
+    "light": "FFFFFF",
+    "soft": "EAF2E3",
+    "text": "1C2B1D",
+    "muted": "5B6F5C",
+    "chart": [
+      "2C5F2D",
+      "97BC62",
+      "E9A23B",
+      "3E7CB1",
+      "B5543C",
+      "8E6C8A"
+    ]
+  },
+  "fonts": {
+    "en": {
+      "head": "Cambria",
+      "body": "Calibri"
+    },
+    "ar": {
+      "head": "Arial",
+      "body": "Arial"
+    }
+  }
+}

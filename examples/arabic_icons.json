@@ -1,0 +1,22 @@
+{
+  "meta": {"title": "اختبار الأيقونات", "language": "ar", "format": "16:9", "footer": "اختبار الأيقونات"},
+  "theme": "forest-moss",
+  "motion": {"animations": "none", "transition": "none"},
+  "slides": [
+    {"layout": "icon_rows", "title": "ست بطاقات بأيقونات متنوعة", "items": [
+      {"icon": "LuWorkflow", "heading": "تصميم سير العمل", "text": "ارسم الخطوات قبل البدء بالتنفيذ."},
+      {"icon": "LuMicroscope", "heading": "جودة البحث والتحقق من كل معلومة", "text": "راجع المصادر الأصلية وسجّل تواريخها."},
+      {"icon": "LuLayoutDashboard", "heading": "لوحات المتابعة", "text": "اعرض الأرقام المهمة فقط."},
+      {"icon": "LuBattery", "heading": "الطاقة", "text": "أيقونة عريضة داخل دائرة."},
+      {"icon": "LuRuler", "heading": "القياس", "text": "أيقونة طويلة ورفيعة."},
+      {"icon": "LuGlobe", "heading": "الانتشار", "text": "أيقونة دائرية."}]},
+    {"layout": "process", "title": "خمس خطوات للتنفيذ", "steps": [
+      {"icon": "LuSearch", "heading": "اكتشف", "text": "تحدّث مع المستخدمين الفعليين."},
+      {"icon": "LuPencilRuler", "heading": "حدّد", "text": "اكتب المشكلة في جملة واحدة."},
+      {"icon": "LuLayoutDashboard", "heading": "جرّب", "text": "ارسم نموذجاً بسيطاً."},
+      {"icon": "LuRocket", "heading": "أطلق", "text": "ابدأ بمجموعة صغيرة."},
+      {"icon": "LuRefreshCw", "heading": "حسّن", "text": "راجع شهرياً."}]},
+    {"layout": "comparison", "title": "مقارنة بعناوين طويلة", "left": {"icon": "LuHouse", "heading": "العمل من المنزل معظم الأيام", "points": ["تركيز هادئ", "بدون مواصلات", "يحتاج روتيناً واضحاً للتواصل"]},
+      "right": {"icon": "LuBuilding2", "heading": "العمل من مكتب مشترك", "points": ["تواصل غير رسمي سهل", "بداية ونهاية واضحة", "تكاليف ومواصلات ثابتة"]}, "verdict": "اختر حسب الدور ثم راجع."}
+  ]
+}

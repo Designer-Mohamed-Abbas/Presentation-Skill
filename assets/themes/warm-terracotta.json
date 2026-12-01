@@ -1,0 +1,31 @@
+{
+  "name": "Warm Terracotta",
+  "colors": {
+    "primary": "B85042",
+    "secondary": "A7BEAE",
+    "accent": "E0A458",
+    "dark": "3B1F1A",
+    "light": "FFFFFF",
+    "soft": "F6ECE8",
+    "text": "2E1F1C",
+    "muted": "7A6560",
+    "chart": [
+      "B85042",
+      "A7BEAE",
+      "E0A458",
+      "5E7F8C",
+      "8E6C8A",
+      "D98B73"
+    ]
+  },
+  "fonts": {
+    "en": {
+      "head": "Cambria",
+      "body": "Calibri"
+    },
+    "ar": {
+      "head": "Arial",
+      "body": "Arial"
+    }
+  }
+}

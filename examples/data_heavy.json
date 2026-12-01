@@ -1,0 +1,24 @@
+{
+  "meta": {"title": "Quarterly Dashboard (Sample Data)", "author": "Analytics", "language": "en", "format": "16:9", "footer": "Sample data for layout testing only"},
+  "theme": "charcoal-minimal",
+  "motion": {"transition": {"type": "fade", "duration": 0.5}, "trigger": "afterPrevious"},
+  "slides": [
+    {"layout": "title", "label": "Sample data", "title": "Quarterly Dashboard", "subtitle": "Illustrative figures for layout testing", "author": "Analytics", "date": "Q4"},
+    {"layout": "stats", "title": "Headline metrics", "stats": [
+      {"value": "128k", "label": "Active users", "source": "Illustrative"},
+      {"value": "4.2%", "label": "Conversion rate", "source": "Illustrative"},
+      {"value": "$3.4M", "label": "Revenue", "source": "Illustrative"},
+      {"value": "92", "label": "Support score", "source": "Illustrative"}], "note": "All values on this slide are made up for testing."},
+    {"layout": "chart", "title": "Revenue by quarter", "chart": {"type": "bar", "labels": ["Q1", "Q2", "Q3", "Q4"], "series": [{"name": "2025", "values": [2.1, 2.4, 2.9, 3.1]}, {"name": "2026", "values": [2.6, 3.0, 3.3, 3.4]}], "unit": "USD millions"}, "bullets": ["Both years rise through the year", "2026 leads in every quarter"], "source": "Illustrative sample data"},
+    {"layout": "chart", "title": "Weekly active users", "chart": {"type": "line", "labels": ["W1", "W2", "W3", "W4", "W5", "W6"], "series": [{"name": "Users (k)", "values": [98, 104, 109, 115, 121, 128]}], "unit": "thousands", "showValues": true}, "source": "Illustrative sample data"},
+    {"layout": "chart", "title": "Traffic sources", "chart": {"type": "doughnut", "labels": ["Search", "Direct", "Referral", "Social"], "series": [{"name": "Share", "values": [42, 28, 18, 12]}]}, "bullets": ["Search is the largest source", "Social is the smallest"], "source": "Illustrative sample data"},
+    {"layout": "chart", "title": "Tickets by category", "chart": {"type": "barh", "labels": ["Billing", "Login", "Performance", "Feature requests"], "series": [{"name": "Tickets", "values": [320, 210, 150, 95]}]}, "source": "Illustrative sample data"},
+    {"layout": "table", "title": "Regional summary", "columns": ["Region", "Users (k)", "Revenue ($M)", "Growth"], "rows": [["North", "42", "1.3", "+6%"], ["South", "31", "0.9", "+4%"], ["East", "34", "0.8", "+7%"], ["West", "21", "0.4", "+2%"]], "source": "Illustrative sample data"},
+    {"layout": "icon_rows", "title": "What to watch next", "items": [
+      {"icon": "LuTrendingUp", "heading": "Growth", "text": "Track weekly users against the plan."},
+      {"icon": "LuShieldCheck", "heading": "Quality", "text": "Keep the support score above target."},
+      {"icon": "LuWallet", "heading": "Revenue", "text": "Review pricing after two more quarters."},
+      {"icon": "LuHeadphones", "heading": "Support", "text": "Reduce billing tickets with clearer invoices."}]},
+    {"layout": "conclusion", "title": "Summary", "points": ["Revenue and users both trend up", "Search drives most traffic", "Billing is the top support topic"], "cta": "Review again next quarter"}
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Teal Trust",
+  "colors": {
+    "primary": "0B6E75",
+    "secondary": "13A89E",
+    "accent": "F2A541",
+    "dark": "0A2F33",
+    "light": "FFFFFF",
+    "soft": "E8F3F3",
+    "text": "1E2D2F",
+    "muted": "5B7173",
+    "chart": [
+      "0B6E75",
+      "13A89E",
+      "F2A541",
+      "E4572E",
+      "6C8EAD",
+      "8E6C8A"
+    ]
+  },
+  "fonts": {
+    "en": {
+      "head": "Cambria",
+      "body": "Calibri"
+    },
+    "ar": {
+      "head": "Arial",
+      "body": "Arial"
+    }
+  }
+}
